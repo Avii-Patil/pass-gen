@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Random Password Generator"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/passwordField"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Generated Password"
+            android:focusable="false"
+            android:clickable="false"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/lengthText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Length: 8"
+            android:layout_marginTop="15dp"/>
+
+        <SeekBar
+            android:id="@+id/lengthSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="20"
+            android:progress="8"/>
+
+        <CheckBox
+            android:id="@+id/upperCase"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Include Uppercase"/>
+
+        <CheckBox
+            android:id="@+id/lowerCase"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Include Lowercase"/>
+
+        <CheckBox
+            android:id="@+id/numbers"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Include Numbers"/>
+
+        <CheckBox
+            android:id="@+id/specialChars"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Include Special Characters"/>
+
+        <Button
+            android:id="@+id/generateBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Generate Password"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/copyBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Copy Password"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/saveBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Password"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:id="@+id/strengthText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Strength:"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp"/>
+
+    </LinearLayout>
+</ScrollView>
